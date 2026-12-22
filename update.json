@@ -1,6 +1,6 @@
 {
-  "version": "1.1.9",
-  "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.1.9.zip",
-  "sha256": "23d2fb4c7878180dde53d14d6c7280618f71d3383f005440cde330c13896e920",
-  "notes": "Ringan: tidak muat semua akun barengan, Monitor mati bawaan, warming up macet reload otomatis. Sesi/akun/catatan tidak disentuh."
+  "version": "1.1.10",
+  "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.1.10.zip",
+  "sha256": "21397d723e0ade1a5da2c37e42d192be06b79c0f038870a5673f9a2155b2ca00",
+  "notes": "Tulisan sidebar kiri bisa diseleksi + dicopy, klik kanan salin email/nama/divisi/catatan. Ringan v1.1.9 tetap."
 }
