@@ -1,6 +1,6 @@
 {
-  "version": "1.1.10",
-  "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.1.10.zip",
-  "sha256": "21397d723e0ade1a5da2c37e42d192be06b79c0f038870a5673f9a2155b2ca00",
-  "notes": "Tulisan sidebar kiri bisa diseleksi + dicopy, klik kanan salin email/nama/divisi/catatan. Ringan v1.1.9 tetap."
+  "version": "1.1.11",
+  "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.1.11.zip",
+  "sha256": "e5515efbff4aa7199d23490b95cdf6a2095de65e580ccd4a1da8f1d230f3fd95",
+  "notes": "Watchdog warming up tidak reload loop lagi: ditunggu 3 menit, reload otomatis maksimal 1x, sesudah itu tombol manual."
 }
