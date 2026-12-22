@@ -1,6 +1,6 @@
 {
-  "version": "1.0.12",
-  "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.0.12.zip",
-  "sha256": "6385cd9723a3a3d52da1697c194f9a1fb4ffe3a5428fba6c551193eaecb1923e",
-  "notes": "Perbaikan kirim file/caption Ruang Bersama: caption diketik pakai input asli Chromium (CDP Input.insertText) biar tombol kirim muncul, bukan suntikan JS di webview tersembunyi. Basis v1.0.11, login/akun/catatan tidak disentuh."
+  "version": "1.0.13",
+  "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.0.13.zip",
+  "sha256": "e85746e3503bf58a34a11f9c3a90f4f41adadd355abf662fbb5257bba5c642fb",
+  "notes": "Perbaikan kirim teks Ruang Bersama: webview peserta ditampilkan sebentar sebagai panel kecil, Enter asli dari main process (CDP) diulang sampai terkirim, fase kirim diantre satu akun sekali jalan. Basis v1.0.12, login/akun/catatan tidak disentuh."
 }
