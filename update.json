@@ -1,6 +1,6 @@
 {
-  "version": "1.0.9",
-  "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.0.9-kirim.zip",
-  "sha256": "7e77fd165fafad07fc393a901c2e12dfe1adbee4b82abbd198ba72d2cbd74d8e",
-  "notes": "Perbaikan kirim Ruang Bersama: tombol kirim ikon tanpa label ketemu, ditunggu/dicoba ulang sampai aktif, cadangan Enter. Basis v1.0.8-backup, login/akun/catatan tidak disentuh."
+  "version": "1.0.10",
+  "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.0.10.zip",
+  "sha256": "b7d6dceedec12d361a218ae43ad497cea70225ff5c8ccd342a0026f93f3666f0",
+  "notes": "Status peserta Ruang Bersama ringkas satu baris bisa dilipat, kolom chat lega. Kirim file: gerbang unggahan selesai diperbaiki (tidak lagi menunggu tombol kirim sebelum caption), chip nama terpotong terdeteksi, caption dicoba ulang. Basis v1.0.9, login/akun/catatan tidak disentuh."
 }
