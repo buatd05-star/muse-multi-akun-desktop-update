@@ -1,6 +1,6 @@
 {
-  "version": "1.1.13",
-  "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.1.13.zip",
-  "sha256": "aa5489f43d09b94b09e2db3e22b768e7091b8721e585c25cdf51b43978859a7f",
-  "notes": "Webview akun tidak dipindah di DOM lagi; warming up tidak ulang tiap pindah tampilan."
+  "version": "1.1.14",
+  "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.1.14.zip",
+  "sha256": "5654e80abe78d0a3620a4348b02c999ff15b8d3ee03ce136de101295138860ec",
+  "notes": "Arsitektur WebContentsView per akun, partition sama, sesi tidak disentuh."
 }
