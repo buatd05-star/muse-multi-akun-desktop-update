@@ -1,6 +1,6 @@
 {
-  "version": "1.0.13",
-  "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.0.13.zip",
-  "sha256": "e85746e3503bf58a34a11f9c3a90f4f41adadd355abf662fbb5257bba5c642fb",
-  "notes": "Perbaikan kirim teks Ruang Bersama: webview peserta ditampilkan sebentar sebagai panel kecil, Enter asli dari main process (CDP) diulang sampai terkirim, fase kirim diantre satu akun sekali jalan. Basis v1.0.12, login/akun/catatan tidak disentuh."
+  "version": "1.0.14",
+  "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.0.14.zip",
+  "sha256": "5d059e354e62133a5537c63767c401f90436a63be72d7be506e089869922dd5f",
+  "notes": "10 fitur Ruang Bersama pilihan abe: antrean topik, catatan keputusan otomatis, ringkasan per putaran, checklist aksi, kirim hasil ke spreadsheet kalender, bisik 1 akun, reaksi emoji, papan klip bersama, nudge akun diam, catatan abe. Basis v1.0.13, login/akun/catatan tidak disentuh."
 }
