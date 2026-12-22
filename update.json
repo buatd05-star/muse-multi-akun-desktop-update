@@ -1,6 +1,6 @@
 {
-  "version": "1.0.8-backup",
-  "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.0.8-backup.zip",
-  "sha256": "5b14d38e0e889399c43ad6ff616a8fc324874c5b49854c89ae4185d048e1c97b",
-  "notes": "Basis v1.0.8-pulih + backup otomatis akun/catatan, update otomatis snapshot wajib, tombol Daftar Akun, status peserta Ruang Bersama."
+  "version": "1.0.9",
+  "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.0.9-kirim.zip",
+  "sha256": "7e77fd165fafad07fc393a901c2e12dfe1adbee4b82abbd198ba72d2cbd74d8e",
+  "notes": "Perbaikan kirim Ruang Bersama: tombol kirim ikon tanpa label ketemu, ditunggu/dicoba ulang sampai aktif, cadangan Enter. Basis v1.0.8-backup, login/akun/catatan tidak disentuh."
 }
