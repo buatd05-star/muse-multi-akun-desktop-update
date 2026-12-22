@@ -1,6 +1,6 @@
 {
-  "version": "1.1.4",
-  "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.1.4.zip",
-  "sha256": "0433aa7f70709436f98400608b03ed390571aeff3df180d54917dc8a15e483b0",
-  "notes": "Pemulihan akun otomatis: akun yang hilang sesudah update balik sendiri."
+  "version": "1.1.5",
+  "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.1.5.zip",
+  "sha256": "e4f911ec3c01bd35d19b4951a378e019acc2805530e4d81040b6562a371f8f07",
+  "notes": "Pemulihan sesi login otomatis: aplikasi memilih folder data dengan cookie sesi muse.ai terbanyak dan menggabungkan partition kosong dari folder lama, akun+catatan+login balik tanpa login ulang."
 }
