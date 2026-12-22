@@ -1,6 +1,6 @@
 {
-  "version": "1.1.14",
-  "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.1.14.zip",
-  "sha256": "5654e80abe78d0a3620a4348b02c999ff15b8d3ee03ce136de101295138860ec",
-  "notes": "Arsitektur WebContentsView per akun, partition sama, sesi tidak disentuh."
+  "version": "1.0.8-backup",
+  "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.0.8-backup.zip",
+  "sha256": "442f64f425ef9c31bdb11607703575b340fb887b5e77bb2de6d0e926810fc50c",
+  "notes": "Basis v1.0.8-pulih + backup otomatis akun/catatan, update otomatis dengan snapshot wajib, tombol Daftar Akun."
 }
