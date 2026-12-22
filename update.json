@@ -1,6 +1,6 @@
 {
-  "version": "1.1.6",
-  "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.1.6.zip",
-  "sha256": "459a715e8a5e3eb38cc05580e6b158dacabb931c4860a640bb271a6c397f282b",
-  "notes": "Pemulihan sesi dari AppData Local+Roaming, Diagnostik Sesi, folder data dikunci, snapshot sebelum update, tombol Pulihkan Sesi & Akun."
+  "version": "1.1.7",
+  "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.1.7.zip",
+  "sha256": "ae607fc261966acfbf9ee1d956fe68617f60a84e2b1f45ae2a9162350b0da8a1",
+  "notes": "Pemetaan partition bergeser akun-1..13 ke slot akun 0..12, diagnostik menampilkan semua partition."
 }
