@@ -1,6 +1,6 @@
 {
-  "version": "1.1.7",
-  "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.1.7.zip",
-  "sha256": "ae607fc261966acfbf9ee1d956fe68617f60a84e2b1f45ae2a9162350b0da8a1",
-  "notes": "Pemetaan partition bergeser akun-1..13 ke slot akun 0..12, diagnostik menampilkan semua partition."
+  "version": "1.1.9",
+  "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.1.9.zip",
+  "sha256": "23d2fb4c7878180dde53d14d6c7280618f71d3383f005440cde330c13896e920",
+  "notes": "Ringan: tidak muat semua akun barengan, Monitor mati bawaan, warming up macet reload otomatis. Sesi/akun/catatan tidak disentuh."
 }
