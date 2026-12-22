@@ -1,6 +1,6 @@
 {
-  "version": "1.0.11",
-  "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.0.11.zip",
-  "sha256": "b501fb73470184d763ccad8030dc0540854c052e1b9ef8b40bd5cdaddaf2c3bc",
-  "notes": "Split Kolom sekarang bisa 2, 3, atau 4 kolom, pilihan disimpan. Kolom keempat baru dimuat pas pertama ditampilkan. Basis v1.0.10, login/akun/catatan tidak disentuh."
+  "version": "1.0.12",
+  "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.0.12.zip",
+  "sha256": "6385cd9723a3a3d52da1697c194f9a1fb4ffe3a5428fba6c551193eaecb1923e",
+  "notes": "Perbaikan kirim file/caption Ruang Bersama: caption diketik pakai input asli Chromium (CDP Input.insertText) biar tombol kirim muncul, bukan suntikan JS di webview tersembunyi. Basis v1.0.11, login/akun/catatan tidak disentuh."
 }
