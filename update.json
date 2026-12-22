@@ -1,6 +1,6 @@
 {
   "version": "1.0.8-backup",
   "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.0.8-backup.zip",
-  "sha256": "442f64f425ef9c31bdb11607703575b340fb887b5e77bb2de6d0e926810fc50c",
-  "notes": "Basis v1.0.8-pulih + backup otomatis akun/catatan, update otomatis dengan snapshot wajib, tombol Daftar Akun."
+  "sha256": "5b14d38e0e889399c43ad6ff616a8fc324874c5b49854c89ae4185d048e1c97b",
+  "notes": "Basis v1.0.8-pulih + backup otomatis akun/catatan, update otomatis snapshot wajib, tombol Daftar Akun, status peserta Ruang Bersama."
 }
