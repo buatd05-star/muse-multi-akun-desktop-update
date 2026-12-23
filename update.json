@@ -1,6 +1,6 @@
 {
-  "version": "1.0.30",
-  "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.0.30.zip",
-  "sha256": "00309b29691cf31a59686590c03b82e0b725d096765d5f0aac0261f1478f3fd9",
-  "notes": "Tampilan tidak lompat sekilas ke akun peserta saat diskusi/kirim sistem jalan: akun yang lagi dilihat tetap tampil, webview peserta bekerja tak terlihat di belakangnya (Chat per Akun + Ruang Bersama). Akun, catatan, login tidak disentuh. Backup akun+catatan otomatis sebelum update."
+  "version": "1.0.31",
+  "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.0.31.zip",
+  "sha256": "79963a2ece8c2b73ffbb9e6eb0b8d62811fda5b1eeb654bd0736c855470e0fe8",
+  "notes": "Search cepat Ctrl+K / tombol Cari: cari menu, fitur, akun, arsip diskusi, klik hasil langsung buka. Akun, catatan, login tidak disentuh. Backup akun+catatan otomatis sebelum update."
 }
