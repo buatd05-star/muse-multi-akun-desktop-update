@@ -1,6 +1,6 @@
 {
-  "version": "1.0.16",
-  "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.0.16.zip",
-  "sha256": "c543d38f6588fcb80f3297f8f8bbf9c8c45228b54b5b57162d2104f62ef090a4",
-  "notes": "Tombol Lanjut Putaran sesudah kesimpulan Diskusi Otomatis: nyambung transkrip + kesimpulan sebelumnya, peserta/pemimpin sama, nomor putaran meneruskan, ditutup kesimpulan baru. Basis v1.0.15, backup otomatis sebelum update, login/akun/catatan tidak disentuh."
+  "version": "1.0.17",
+  "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.0.17.zip",
+  "sha256": "8dc2e4988665b5cf9cbc3ff88a224fcd50c3bbd0f66ceaa495040e0ff09e55ae",
+  "notes": "Sesi diskusi paralel Ruang Bersama: tab Sesi 1/2/... + tombol Diskusi Baru, diskusi kedua 2-3 akun jalan barengan dengan diskusi 10 akun, peserta/topik/transkrip/status/jeda/stop/Lanjut Putaran tiap tab terpisah, akun yang sama antre giliran tidak tabrakan. Basis v1.0.16, backup otomatis sebelum update, login/akun/catatan tidak disentuh."
 }
