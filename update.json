@@ -1,6 +1,6 @@
 {
-  "version": "1.0.28",
-  "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.0.28.zip",
-  "sha256": "4c0c74b5926c71a6081ac124dc07827a43936199f3a8fc6957f0a6368181c9cf",
-  "notes": "Diskusi Otomatis saling tanya jawab: peserta bisa TANYA KE peserta lain/pemimpin, dijawab sebagai giliran sisipan berikutnya sebelum diskusi lanjut. Backup akun+catatan otomatis sebelum update, login tidak disentuh."
+  "version": "1.0.29",
+  "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.0.29.zip",
+  "sha256": "847faf06db125594a0d6ebd6dee7856569f4491ec6cf9ec8518bf4098725f851",
+  "notes": "Sinkron otomatis PC kantor <-> laptop rumah lewat folder Google Drive yang sama (Fitur Ruang -> Pilih Folder Sinkron di kedua komputer): akun, catatan, pengaturan, arsip diskusi, template, link; terbaru menang; login tidak disentuh. Chat per Akun full area, tidak blank/kecil di pojok lagi. Backup akun+catatan otomatis sebelum update."
 }
