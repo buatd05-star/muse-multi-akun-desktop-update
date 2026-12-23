@@ -1,6 +1,6 @@
 {
-  "version": "1.0.14",
-  "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.0.14.zip",
-  "sha256": "5d059e354e62133a5537c63767c401f90436a63be72d7be506e089869922dd5f",
-  "notes": "10 fitur Ruang Bersama pilihan abe: antrean topik, catatan keputusan otomatis, ringkasan per putaran, checklist aksi, kirim hasil ke spreadsheet kalender, bisik 1 akun, reaksi emoji, papan klip bersama, nudge akun diam, catatan abe. Basis v1.0.13, login/akun/catatan tidak disentuh."
+  "version": "1.0.15",
+  "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.0.15.zip",
+  "sha256": "356486c466ac01580c776e3225f3146c581d70660d352b0c280457ddd1e29e8f",
+  "notes": "Diskusi Otomatis Ruang Bersama: peserta tercentang/semua bergiliran 1-5 putaran sesuai job/catatan, Orion pemimpin, ditutup kesimpulan + pembagian tugas. Basis v1.0.14, backup otomatis sebelum update, login/akun/catatan tidak disentuh."
 }
