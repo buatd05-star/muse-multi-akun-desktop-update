@@ -1,6 +1,6 @@
 {
-  "version": "1.0.20",
-  "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.0.20.zip",
-  "sha256": "d5bd04bde57cf482cfd2aba3b49d6ab3c81b0b42826affe558b22e3444aa01ad",
-  "notes": "6 fitur Diskusi Otomatis pilihan abe: ganti pemimpin tengah diskusi, sub-topik cabang, papan kesepakatan live, arsip diskusi + cari, template siap pakai, ekspor notulen rapi. Interupsi Abe sudah ada sejak v1.0.19. Backup akun+catatan otomatis sebelum update, login tidak disentuh."
+  "version": "1.0.21",
+  "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.0.21.zip",
+  "sha256": "8db4768733191834489ab9ff35698cf87ded6133a4bee26a38594eed773b0bd3",
+  "notes": "Perbaikan interupsi ke 1 akun: pilihan akun target sekarang tampil jelas di panel oranye di bawah bar. Backup akun+catatan otomatis sebelum update, login tidak disentuh."
 }
