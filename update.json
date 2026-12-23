@@ -1,6 +1,6 @@
 {
-  "version": "1.0.27",
-  "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.0.27.zip",
-  "sha256": "17b82d6fee210a4164610fd7feadba4321f739c2eb353af809b69c13e1a9e1cc",
-  "notes": "Link paket skill Drive tersimpan dan URL lengkapnya otomatis disisipkan utuh di prompt Diskusi Otomatis + interupsi, tidak disingkat/dipotong. Backup akun+catatan otomatis sebelum update, login tidak disentuh."
+  "version": "1.0.28",
+  "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.0.28.zip",
+  "sha256": "4c0c74b5926c71a6081ac124dc07827a43936199f3a8fc6957f0a6368181c9cf",
+  "notes": "Diskusi Otomatis saling tanya jawab: peserta bisa TANYA KE peserta lain/pemimpin, dijawab sebagai giliran sisipan berikutnya sebelum diskusi lanjut. Backup akun+catatan otomatis sebelum update, login tidak disentuh."
 }
