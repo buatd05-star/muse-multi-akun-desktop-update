@@ -1,6 +1,6 @@
 {
-  "version": "1.0.31",
-  "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.0.31.zip",
-  "sha256": "79963a2ece8c2b73ffbb9e6eb0b8d62811fda5b1eeb654bd0736c855470e0fe8",
-  "notes": "Search cepat Ctrl+K / tombol Cari: cari menu, fitur, akun, arsip diskusi, klik hasil langsung buka. Akun, catatan, login tidak disentuh. Backup akun+catatan otomatis sebelum update."
+  "version": "1.0.32",
+  "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.0.32.zip",
+  "sha256": "5db397fe9648af644832c9cfa601daa4ca53e133b240505bf8a4be10898d5d39",
+  "notes": "Perbaikan klik hasil search Panel Fitur Ruang (mis. Sinkron): panel kebuka, kotak kesorot, tombol pertama kefokus. Hover hasil search tidak lagi menghilangkan klik. Akun, catatan, login tidak disentuh. Backup akun+catatan otomatis sebelum update."
 }
