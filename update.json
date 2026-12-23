@@ -1,6 +1,6 @@
 {
-  "version": "1.0.18",
-  "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.0.18.zip",
-  "sha256": "8ab5315ac531ebd0678c11cf5339a855faba168cd6bf49d0a3fbec4d04e298f9",
-  "notes": "Diskusi Otomatis bisa di-pause lalu Play Lagi besok sesudah restart tanpa ngulang (posisi giliran, transkrip, kolom timeline tiap tab tersimpan), mode putaran otomatis nambah sampai Orion bilang materi beres dengan batas aman 10 putaran. Basis v1.0.17, backup otomatis sebelum update, login/akun/catatan tidak disentuh."
+  "version": "1.0.19",
+  "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.0.19.zip",
+  "sha256": "b2fe486112ae0068324c65afeaeff1d18bd684b1a404d6d3315fdf1cd139b123",
+  "notes": "Kolom diskusi jauh lebih besar (kartu hampir selebar layar, panel atas ringkas saat diskusi jalan, tombol Perbesar Kolom) + Interupsi Abe di tengah diskusi dengan target Semua/1 akun/Beberapa akun, masuk giliran berikutnya tanpa menghentikan diskusi. Basis v1.0.18, backup otomatis sebelum update, login/akun/catatan tidak disentuh."
 }
