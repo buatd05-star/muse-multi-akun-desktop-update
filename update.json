@@ -1,6 +1,6 @@
 {
-  "version": "1.0.25",
-  "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.0.25.zip",
-  "sha256": "f585cbfa91bd0f4d157c4236b97a4e7daff5e2d6dafc46c74265340011591669",
-  "notes": "Kolom ketik abe tidak ketimpa prompt sistem saat diskusi/interupsi; draft tersimpan otomatis. Backup akun+catatan otomatis sebelum update, login tidak disentuh."
+  "version": "1.0.26",
+  "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.0.26.zip",
+  "sha256": "b8d9e6b8e833c80c9d185e8c6b7be19c39531ce0a32b5ac66f136c0cb79f0e78",
+  "notes": "Kartu peringatan oranye di kolom diskusi kalau akun nunggu approval; klik kartu buka akunnya di Chat per Akun, approve sendiri di sana. Aplikasi tidak mengklik approval. Backup akun+catatan otomatis sebelum update, login tidak disentuh."
 }
