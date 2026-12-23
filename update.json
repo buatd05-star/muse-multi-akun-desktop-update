@@ -1,6 +1,6 @@
 {
-  "version": "1.0.17",
-  "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.0.17.zip",
-  "sha256": "8dc2e4988665b5cf9cbc3ff88a224fcd50c3bbd0f66ceaa495040e0ff09e55ae",
-  "notes": "Sesi diskusi paralel Ruang Bersama: tab Sesi 1/2/... + tombol Diskusi Baru, diskusi kedua 2-3 akun jalan barengan dengan diskusi 10 akun, peserta/topik/transkrip/status/jeda/stop/Lanjut Putaran tiap tab terpisah, akun yang sama antre giliran tidak tabrakan. Basis v1.0.16, backup otomatis sebelum update, login/akun/catatan tidak disentuh."
+  "version": "1.0.18",
+  "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.0.18.zip",
+  "sha256": "8ab5315ac531ebd0678c11cf5339a855faba168cd6bf49d0a3fbec4d04e298f9",
+  "notes": "Diskusi Otomatis bisa di-pause lalu Play Lagi besok sesudah restart tanpa ngulang (posisi giliran, transkrip, kolom timeline tiap tab tersimpan), mode putaran otomatis nambah sampai Orion bilang materi beres dengan batas aman 10 putaran. Basis v1.0.17, backup otomatis sebelum update, login/akun/catatan tidak disentuh."
 }
