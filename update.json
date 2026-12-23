@@ -1,6 +1,6 @@
 {
-  "version": "1.0.26",
-  "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.0.26.zip",
-  "sha256": "b8d9e6b8e833c80c9d185e8c6b7be19c39531ce0a32b5ac66f136c0cb79f0e78",
-  "notes": "Kartu peringatan oranye di kolom diskusi kalau akun nunggu approval; klik kartu buka akunnya di Chat per Akun, approve sendiri di sana. Aplikasi tidak mengklik approval. Backup akun+catatan otomatis sebelum update, login tidak disentuh."
+  "version": "1.0.27",
+  "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.0.27.zip",
+  "sha256": "17b82d6fee210a4164610fd7feadba4321f739c2eb353af809b69c13e1a9e1cc",
+  "notes": "Link paket skill Drive tersimpan dan URL lengkapnya otomatis disisipkan utuh di prompt Diskusi Otomatis + interupsi, tidak disingkat/dipotong. Backup akun+catatan otomatis sebelum update, login tidak disentuh."
 }
