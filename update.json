@@ -1,6 +1,6 @@
 {
-  "version": "1.0.15",
-  "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.0.15.zip",
-  "sha256": "356486c466ac01580c776e3225f3146c581d70660d352b0c280457ddd1e29e8f",
-  "notes": "Diskusi Otomatis Ruang Bersama: peserta tercentang/semua bergiliran 1-5 putaran sesuai job/catatan, Orion pemimpin, ditutup kesimpulan + pembagian tugas. Basis v1.0.14, backup otomatis sebelum update, login/akun/catatan tidak disentuh."
+  "version": "1.0.16",
+  "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.0.16.zip",
+  "sha256": "c543d38f6588fcb80f3297f8f8bbf9c8c45228b54b5b57162d2104f62ef090a4",
+  "notes": "Tombol Lanjut Putaran sesudah kesimpulan Diskusi Otomatis: nyambung transkrip + kesimpulan sebelumnya, peserta/pemimpin sama, nomor putaran meneruskan, ditutup kesimpulan baru. Basis v1.0.15, backup otomatis sebelum update, login/akun/catatan tidak disentuh."
 }
