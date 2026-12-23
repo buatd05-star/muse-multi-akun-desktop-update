@@ -1,6 +1,6 @@
 {
-  "version": "1.0.24",
-  "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.0.24.zip",
-  "sha256": "15c2f21aa12d83e7ab8be48fac44c0a54100baa6d3cb1925559f72b2290090ec",
-  "notes": "Jawaban interupsi akun target sekarang tertangkap dan tampil di kolom diskusi. Backup akun+catatan otomatis sebelum update, login tidak disentuh."
+  "version": "1.0.25",
+  "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.0.25.zip",
+  "sha256": "f585cbfa91bd0f4d157c4236b97a4e7daff5e2d6dafc46c74265340011591669",
+  "notes": "Kolom ketik abe tidak ketimpa prompt sistem saat diskusi/interupsi; draft tersimpan otomatis. Backup akun+catatan otomatis sebelum update, login tidak disentuh."
 }
