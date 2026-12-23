@@ -1,6 +1,6 @@
 {
-  "version": "1.0.22",
-  "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.0.22.zip",
-  "sha256": "93e705c489894282edd9727aea2f479d3f29386062dc1d8bc1224f6a8dc3d8e5",
-  "notes": "Interupsi Abe sekarang prioritas: arahan langsung dikirim dan dijawab akun target (1/beberapa/semua) tanpa nunggu giliran diskusi, diskusi utama lanjut sesudahnya tanpa ngulang. Backup akun+catatan otomatis sebelum update, login tidak disentuh."
+  "version": "1.0.23",
+  "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.0.23.zip",
+  "sha256": "8ca218b7999cc616928738ae0ef7c67c4b6f3ef5e7a828e905ef9c92ab916c52",
+  "notes": "Cek Update diperbaiki: manifest dibaca lewat GitHub API, tidak kena cache lama. Backup akun+catatan otomatis sebelum update, login tidak disentuh."
 }
