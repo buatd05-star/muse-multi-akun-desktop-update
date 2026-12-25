@@ -1,6 +1,6 @@
 {
-  "version": "1.0.35",
-  "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.0.35.zip",
-  "sha256": "72e8974c4230ac8426b06df47a2e60ff71e7f8d8c69990dfc066c3a835d8ae37",
-  "notes": "Popup Connect Google Sheets/Drive/OAuth sekarang kebuka di jendela aplikasi dengan sesi akun yang sama persis (partition akun pengklik), bukan ditolak/browser luar. Perbaikan scroll/draft/kursor v1.0.34 tetap."
+  "version": "1.0.36",
+  "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.0.36.zip",
+  "sha256": "26cc2cd5b5787e0a292f7ab821698412b2c7cdc177f9cfd7bab7c26d74e5667a",
+  "notes": "Timeline Ruang Bersama rapi: kartu jawaban bersih, prompt sistem terlipat di Lihat prompt, jawaban panjang Baca selengkapnya. Logika diskusi/kirim/approval tidak berubah."
 }
