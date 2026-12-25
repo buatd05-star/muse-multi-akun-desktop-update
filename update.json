@@ -1,6 +1,6 @@
 {
-  "version": "1.0.33",
-  "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.0.33.zip",
-  "sha256": "8b6fac44f76062612d9da2dab74281ddea38cda271542d2fc73ae1541280501a",
-  "notes": "Prompt sistem Diskusi Otomatis tidak pernah mengetik ke akun yang lagi lu lihat (ditunda sampai pindah akun), draft per akun disimpan+dipulihkan, identitas akun diverifikasi sebelum ketik/Enter. Timeline tidak auto-scroll kalau lagi baca di atas, ada tombol Chat baru. Akun, catatan, login, sinkron tidak disentuh. Backup akun+catatan otomatis sebelum update."
+  "version": "1.0.34",
+  "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.0.34.zip",
+  "sha256": "c6b4d1ded7c73bc84ba14c7bedcfb321b05c6caa5609fb74cdee39443cf62c33",
+  "notes": "Timeline tidak auto-scroll lagi saat lu baca di atas (anchor persis + tombol Chat baru). Input asli dilarang saat lu di Chat/Split/Monitor atau lagi ngetik, jadi kolom ketik + kursor lu tidak diganggu prompt sistem."
 }
