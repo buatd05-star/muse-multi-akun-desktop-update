@@ -1,6 +1,6 @@
 {
-  "version": "1.0.32",
-  "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.0.32.zip",
-  "sha256": "5db397fe9648af644832c9cfa601daa4ca53e133b240505bf8a4be10898d5d39",
-  "notes": "Perbaikan klik hasil search Panel Fitur Ruang (mis. Sinkron): panel kebuka, kotak kesorot, tombol pertama kefokus. Hover hasil search tidak lagi menghilangkan klik. Akun, catatan, login tidak disentuh. Backup akun+catatan otomatis sebelum update."
+  "version": "1.0.33",
+  "url": "https://raw.githubusercontent.com/buatd05-star/muse-multi-akun-desktop-update/main/update-kecil-desktop-v1.0.33.zip",
+  "sha256": "8b6fac44f76062612d9da2dab74281ddea38cda271542d2fc73ae1541280501a",
+  "notes": "Prompt sistem Diskusi Otomatis tidak pernah mengetik ke akun yang lagi lu lihat (ditunda sampai pindah akun), draft per akun disimpan+dipulihkan, identitas akun diverifikasi sebelum ketik/Enter. Timeline tidak auto-scroll kalau lagi baca di atas, ada tombol Chat baru. Akun, catatan, login, sinkron tidak disentuh. Backup akun+catatan otomatis sebelum update."
 }
